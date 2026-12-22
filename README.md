@@ -42,6 +42,7 @@ Currently:
 
 ### Last Projects: 
 - **[NotepadRR](https://github.com/0xymg/notepadrr)** An open-source rewrite of Notepad++ for macOS, built with Rust.
+- **[EDTR.md](https://edtr.md)** A browser-based Markdown editor with live preview, cloud sync, and built-in web publishing.
 - **[Worklyn](https://worklyn.co)** AI-native back office for freelancers and founders. Runs the work, minds the money, and answers like a CFO.
 <br/>
 
