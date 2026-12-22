@@ -41,9 +41,9 @@ Currently:
 </div>
 
 ### Last Projects: 
-- **[NotepadRR](https://github.com/0xymg/notepadrr)** An open-source rewrite of Notepad++ for macOS, built with Rust.
-- **[EDTR.md](https://edtr.md)** A Markdown workspace for you and your AI agents. From a Markdown lover to Markdown lovers.
-- **[Worklyn](https://worklyn.co)** AI-native back office for freelancers and founders. Runs the work, minds the money, and answers like a CFO.
+- <img src="assets/projects/notepadrr.svg" width="18" height="18" align="absmiddle" alt=""> **[NotepadRR](https://github.com/0xymg/notepadrr)** An open-source rewrite of Notepad++ for macOS, built with Rust.
+- <img src="assets/projects/edtr.svg" width="18" height="18" align="absmiddle" alt=""> **[EDTR.md](https://edtr.md)** A Markdown workspace for you and your AI agents. From a Markdown lover to Markdown lovers.
+- <img src="assets/projects/worklyn.png" width="18" height="18" align="absmiddle" alt=""> **[Worklyn](https://worklyn.co)** AI-native back office for freelancers and founders. Runs the work, minds the money, and answers like a CFO.
 <br/>
 
 <div align="center">
